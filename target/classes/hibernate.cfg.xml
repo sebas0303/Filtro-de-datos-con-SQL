@@ -24,12 +24,8 @@
         <!-- 'update' actualiza la estructura de las tablas existentes sin borrar los datos -->
         <property name="hbm2ddl.auto">update</property>
         
-        <!-- Aquí se declararán más adelante las clases mapeadas/entidades -->
+        <!-- Registro de Clases Mapeadas (Entidades) -->
         <mapping class="ut4.persistencia.ejerciciout4.Nave"/>
-        
-        <!-- Registro de Clases Mapeadas -->
-        <mapping class="ut4.persistencia.ejerciciout4.EjercicioUT4"/>
-        <mapping class="ut4.persistencia.ejerciciout4.HibernateUtil"/>
         <mapping class="ut4.persistencia.ejerciciout4.Planeta"/> 
     </session-factory>
 </hibernate-configuration>

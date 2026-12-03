@@ -48,6 +48,14 @@ public class Nave implements Serializable {
     public Nave() {
     }
 
+    // Constructor parametrizado sin planeta para registrar naves independientes
+    public Nave(String nombre, String modelo, int capacidadPasajeros, String estadoSistema) {
+        this.nombre = nombre;
+        this.modelo = modelo;
+        this.capacidadPasajeros = capacidadPasajeros;
+        this.estadoSistema = estadoSistema;
+    }
+
     // Constructor parametrizado para facilitar las inserciones en los laboratorios
     public Nave(String nombre, String modelo, int capacidadPasajeros, String estadoSistema, Planeta planetaOrigen) {
         this.nombre = nombre;

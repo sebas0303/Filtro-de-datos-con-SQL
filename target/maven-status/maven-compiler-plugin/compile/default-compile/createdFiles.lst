@@ -1,6 +1,9 @@
 ut4\persistencia\ejerciciout4\Nave.class
 ut4\persistencia\ejerciciout4\EjercicioUT4.class
+ut4\persistencia\ejerciciout4\TestUnoMuchos.class
 ut4\persistencia\ejerciciout4\GestionCRUD.class
+ut4\persistencia\ejerciciout4\MainHangar.class
+ut4\persistencia\ejerciciout4\HangarControl.class
 ut4\persistencia\ejerciciout4\HibernateUtil.class
 ut4\persistencia\ejerciciout4\Planeta.class
 ut4\persistencia\ejerciciout4\TestRelaciones.class
