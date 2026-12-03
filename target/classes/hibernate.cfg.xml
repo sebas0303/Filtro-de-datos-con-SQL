@@ -26,7 +26,6 @@
         
         <!-- Registro de Clases Mapeadas (Entidades) -->
         <mapping class="ut4.persistencia.ejerciciout4.Nave"/>
-        <mapping class="ut4.persistencia.ejerciciout4.Planeta"/> 
     </session-factory>
 </hibernate-configuration>
 
